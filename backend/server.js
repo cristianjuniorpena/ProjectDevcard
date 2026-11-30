@@ -77,7 +77,7 @@ const projetos = [
     nome: "divulgação do portfólio",
     tipo: "Projeto de divulgação",
     descricao: "Site para guardar meus conhecimentos e progresso como dev",
-  },
+  }
 ];
 
 const gitRepositorios = [{
@@ -86,23 +86,23 @@ const gitRepositorios = [{
   descricao: "projeto de clonagem da interface do youtube, buscando compreender estruturas html e css",
   siteLink: "https://cristianjuniorpena.github.io/Youtube-Clone-Project/"
 },
- {
-  link: "https://github.com/cristianjuniorpena/ProjectWebAppFASTapi",
-  nome: "Lista CSVs",
-  descricao: "projeto VITE e FASTapi que cria lista baseado nos CSVs enviados pelo usuário",
-  siteLink: "https://cristianjuniorpena.github.io/ProjectWebAppFASTapi/"
-},
-{
-  link: "https://github.com/cristianjuniorpena/projeto-salgad-o",
-  nome: "projeto salgado",
-  descricao: "esse site é podre, só estou usando ele para testar a estrutura html desse site",
-  siteLink : "https://cristianjuniorpena.github.io/projeto-salgad-o/"
-},
 {
   link: "https://github.com/cristianjuniorpena/ProjectPySide6",
   nome: "Projeto PySide6",
   descricao: "um projeto criado com pyside6 com conexão mysqlWorkbanch para registrar empresas",
   siteLink: ''
+},
+{
+  link: "https://github.com/cristianjuniorpena/ProjectPJ",
+  nome: "ProjectPJ",
+  descricao: "um projeto desenvolvido com fastapi, postgres + sqlachemy + alembic, uma aplicação focada em estruturar um site focando nos príncipios de um backend bem aplicado",
+  siteLink: 'https://project-pj-nu.vercel.app/'
+},
+{
+  link: "https://github.com/cristianjuniorpena/lista2",
+  nome: "lista de compras",
+  descricao: "um site desenvolvido na escola de forma acadêmica, treinando conceitos de login, crud, autorização.",
+  siteLink: 'https://lista-de-compras-proj-3.vercel.app/login.html'
 }
 ]
 
