@@ -92,7 +92,7 @@ function App() {
           <div>
             <p className="etiqueta">Projeto 1 · DevCard VibeCode</p>
             <h1>{perfil ? perfil.nome : "Carregando DevCard..."}</h1>
-            {perfil && <p className="apelido">@{perfil.apelido}</p>}
+            {perfil && perfil.apelido && <p className="apelido">@{perfil.apelido}</p>}
           </div>
 
           <div className="avatar">

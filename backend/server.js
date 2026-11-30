@@ -17,7 +17,7 @@ app.use("/imgs", express.static(pastaImgs));
 
 const perfil = {
   nome: "Dev em Formação",
-  apelido: "Papai Dotadão",
+  apelido: '',
   turma: "3º SIS",
   area: "Programação Mobile e Back-End",
   status: "Aprendendo a criar projetos reais com apoio da IA",
