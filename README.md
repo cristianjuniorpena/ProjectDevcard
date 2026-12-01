@@ -28,7 +28,7 @@ Precisa de dois terminais.
 ```bash
 cd backend
 npm install
-npm run dev
+node server.js
 ```
 
 **Terminal 2 — front-end (porta 5173):**
@@ -76,7 +76,7 @@ O Render constrói o front-end e sobe o back-end no mesmo serviço.
 
 | Campo            | Valor                              |
 | ---------------- | ---------------------------------- |
-| Build Command    | `cd frontend && npm install && npm run build` |
+| Build Command    | `npm install && npm run build` |
 | Start Command    | `cd backend && npm start`          |
 | Node (Environment)| 20.19 ou superior                 |
 
