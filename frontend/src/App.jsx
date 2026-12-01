@@ -1,4 +1,4 @@
-import { use, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSun, faMoon } from "@fortawesome/free-regular-svg-icons";
 import "./App.css";
@@ -119,6 +119,39 @@ function App() {
             </div>
 
             <p className="bio">{perfil.bio}</p>
+
+            <div className="contatos">
+              <h2>Contatos e perfis</h2>
+
+              <ul className="lista-contatos">
+                {perfil.contatos?.map((contato) => {
+                  const externo = contato.link?.startsWith("http");
+
+                  return (
+                    <li className="contato" key={contato.tipo}>
+                      <span className={`contato-rotulo rotulo-${contato.tipo}`}>
+                        {contato.rotulo}
+                      </span>
+
+                      {contato.link ? (
+                        <a
+                          className="contato-valor"
+                          href={contato.link}
+                          {...(externo && {
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                          })}
+                        >
+                          {contato.valor}
+                        </a>
+                      ) : (
+                        <span className="contato-valor">{contato.valor}</span>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
           </section>
         )}
 

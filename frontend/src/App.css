@@ -219,6 +219,66 @@ h1 {
   line-height: 1.7;
 }
 
+.contatos {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-interno);
+}
+
+.lista-contatos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contato {
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: var(--bg-card-interno);
+  border: 1px solid var(--border-interno);
+}
+
+.contato-rotulo {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--cor-texto-muted);
+  font-size: 0.78rem;
+}
+
+.contato-valor {
+  color: var(--cor-destaque);
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.contato-valor:hover {
+  text-decoration: underline;
+}
+
+.rotulo-linkedin {
+  color: #60a5fa;
+}
+
+.rotulo-github {
+  color: var(--cor-texto);
+}
+
+.rotulo-whatsapp {
+  color: #34D399;
+}
+
+body.tema-claro .rotulo-linkedin {
+  color: #2563eb;
+}
+
+body.tema-claro .rotulo-whatsapp {
+  color: #059669;
+}
+
 .cabecalho-bloco {
   display: flex;
   align-items: center;
@@ -504,7 +564,8 @@ h2 {
 
   .info-grid,
   .projetos,
-  .repositorios {
+  .repositorios,
+  .lista-contatos {
     grid-template-columns: 1fr;
   }
 

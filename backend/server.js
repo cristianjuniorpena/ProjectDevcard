@@ -17,11 +17,37 @@ app.use("/imgs", express.static(pastaImgs));
 
 const perfil = {
   nome: "Dev em Formação",
-  apelido: '',
+  apelido: 'Cristian Junior',
   turma: "3º SIS",
-  area: "Programação Mobile e Back-End",
-  status: "Aprendendo a criar projetos reais com apoio da IA",
-  bio: "Estudante de Desenvolvimento de Sistemas explorando React, Node, Express e boas práticas de vibecoding.",
+  area: "Programação Backend",
+  status: "Aprendendo a criar projetos reais com apoio da IA, fundamentos e boas práticas",
+  bio: "Estudante de Desenvolvimento de Sistemas explorando React, Node, Express e uso responsável da IA.",
+  contatos: [
+    {
+      tipo: "email",
+      rotulo: "Email",
+      valor: "cristianjuniorpena@gmail.com",
+      link: "mailto:cristianjuniorpena@gmail.com"
+    },
+    {
+      tipo: "whatsapp",
+      rotulo: "WhatsApp",
+      valor: "+55 43 98428-4336",
+      link: "https://wa.me/5543984284336"
+    },
+    {
+      tipo: "linkedin",
+      rotulo: "LinkedIn",
+      valor: "cristian-junior-pena-ferreira",
+      link: "https://linkedin.com/in/cristian-junior-pena-ferreira-2a266b36a"
+    },
+    {
+      tipo: "github",
+      rotulo: "GitHub",
+      valor: "@cristianjuniorpena",
+      link: "https://github.com/cristianjuniorpena"
+    }
+  ]
 };
 
 const habilidades = [
@@ -51,7 +77,7 @@ const habilidades = [
   {
     nome: "Python",
     nivel: "intermediário",
-    descricao: "lógica de programação boa e conhecimento com bibliotecas FASTapi, Pyside6, requests, SQLite, etc.",
+    descricao: "lógica de programação boa e conhecimento com bibliotecas FASTapi, Pyside6, requests, SQLite, SQLAlchemy, Alembic, Pyside6",
     img: "/imgs/python.png"
   },
   {
